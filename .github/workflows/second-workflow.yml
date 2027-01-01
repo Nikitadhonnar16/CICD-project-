@@ -1,14 +1,14 @@
-name : second-workflow 
-on : push 
+name: second-workflow
+on:push
 jobs:
-  first job:
-    runs-on:ubuntu-latest
+  frst-job:
+    runs-on: ubuntu-latest
     steps:
       -name: "welcome to first job"
-        run:"run first job"
-
-  Second job:
-    runs-on:ubuntu-latest
+      run: echo "running first job"
+  
+  second-job:
+    runs-on: ubuntu-latest
     steps:
-      -name : "welcome to second job"
-        run:"run second job"
+      -name: "welcome to second job"
+      run : echo "running second job"
