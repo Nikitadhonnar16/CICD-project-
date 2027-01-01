@@ -4,11 +4,11 @@ jobs:
   frst-job:
     runs-on: ubuntu-latest
     steps:
-      -name: "welcome to first job"
-      run: echo "running first job"
+      - name: "welcome to first job"
+        run: echo "running first job"
   
   second-job:
     runs-on: ubuntu-latest
     steps:
-      -name: "welcome to second job"
-      run : echo "running second job"
+      - name: "welcome to second job"
+        run : echo "running second job"
